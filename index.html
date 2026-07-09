@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Luis Pablo Sánchez Fabián — Geógrafo Aplicado, Analista SIG e Investigador Socioterritorial egresado de la UNAM." />
+  <title>Luis Pablo Sánchez Fabián — Geógrafo Aplicado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>LPSF<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"      class="nav-link">Sobre mí</a></li>
+        <li><a href="#skills"     class="nav-link">Habilidades</a></li>
+        <li><a href="#experience" class="nav-link">Experiencia</a></li>
+        <li><a href="#education"  class="nav-link">Formación</a></li>
+        <li><a href="#projects"   class="nav-link">Proyectos</a></li>
+        <li><a href="#contact"    class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg"></div>
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Disponible · Tiempo completo · Lun–Sáb</span>
+      </div>
+      <div class="hero-greeting">
+        <span class="terminal-prompt">$ whoami</span>
+      </div>
+      <h1 class="hero-title">
+        Hola, soy <span class="gradient-text">Luis Pablo<br>Sánchez Fabián</span>
+      </h1>
+      <div class="hero-roles">
+        <span class="role-prefix">// </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor-blink">_</span>
+      </div>
+      <p class="hero-description">
+        Geógrafo Aplicado titulado por la UNAM con experiencia en investigación socioterritorial, análisis SIG y trabajo con comunidades vulnerables. Transformo datos territoriales en decisiones con impacto real.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="heroCtaProjects">
+          <span>Ver Proyectos</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="heroCtaContact">
+          <span>Contactarme</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 01. about</span>
+        <h2 class="section-title">Sobre <span class="gradient-text">mí</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-card-info">
+            <div class="info-line">
+              <span class="info-icon">📍</span>
+              <span>CDMX</span>
+            </div>
+            <div class="info-line">
+              <span class="info-icon">🎓</span>
+              <span>Geógrafo Aplicado · UNAM 2024</span>
+            </div>
+            <div class="info-line">
+              <span class="info-icon">🗓️</span>
+              <span>23 años</span>
+            </div>
+            <div class="info-line">
+              <span class="info-icon">🌐</span>
+              <span>Español nativo · Inglés intermedio</span>
+            </div>
+            <div class="info-line">
+              <span class="info-icon">✅</span>
+              <span>Disponible lun–sáb · Tiempo completo</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-paragraph">
+            Soy <strong>Geógrafo Aplicado titulado por la UNAM</strong> con sólida experiencia en investigación socioterritorial, trabajo de campo y análisis socioeconómico. He participado en proyectos con comunidades vulnerables, levantamiento de datos, aplicación de instrumentos de investigación, elaboración de informes técnicos y facilitación de talleres participativos.
+          </p>
+          <p class="about-paragraph">
+            He colaborado con instituciones como <strong>PNUD México</strong>, <strong>WRI México</strong>, <strong>SEMOVI</strong>, el <strong>Instituto de Geografía de la UNAM</strong> y organizaciones civiles, desarrollando análisis de vulnerabilidad social, cartografía temática y evaluaciones de impacto territorial.
+          </p>
+          <p class="about-paragraph">
+            Cuento con gran facilidad de comunicación con distintos perfiles sociales, desde comunidades de base hasta tomadores de decisión en el sector público e internacional.
+          </p>
+          <div class="about-terminal">
+            <div class="terminal-header">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+              <span class="t-title">perfil.json</span>
+            </div>
+            <pre class="terminal-body"><code><span class="json-key">"nombre"</span>:       <span class="json-str">"Luis Pablo Sánchez Fabián"</span>,
+<span class="json-key">"rol"</span>:          <span class="json-str">"Geógrafo Aplicado · Analista SIG"</span>,
+<span class="json-key">"herramientas"</span>: [<span class="json-str">"QGIS"</span>, <span class="json-str">"ArcGIS"</span>, <span class="json-str">"R"</span>, <span class="json-str">"Python"</span>],
+<span class="json-key">"enfoque"</span>:      <span class="json-str">"Territorio, Datos &amp; Comunidad"</span>,
+<span class="json-key">"disponible"</span>:   <span class="json-bool">true</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 02. skills</span>
+        <h2 class="section-title">Habilidades <span class="gradient-text">y competencias</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗺️</span>
+            <h3>SIG & Análisis Territorial</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item" data-skill="QGIS" data-level="90">
+              <div class="skill-bar-header">
+                <span class="skill-name">QGIS</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--target: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" data-skill="ArcGIS" data-level="80">
+              <div class="skill-bar-header">
+                <span class="skill-name">ArcGIS</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--target: 80%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" data-skill="R" data-level="85">
+              <div class="skill-bar-header">
+                <span class="skill-name">R (análisis espacial)</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--target: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" data-skill="Python" data-level="75">
+              <div class="skill-bar-header">
+                <span class="skill-name">Python</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--target: 75%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" data-skill="Power BI" data-level="80">
+              <div class="skill-bar-header">
+                <span class="skill-name">Power BI</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--target: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🔬</span>
+            <h3>Investigación & Trabajo de Campo</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Levantamiento de datos</span>
+            <span class="skill-tag">Observación participante</span>
+            <span class="skill-tag">Entrevistas domiciliarias</span>
+            <span class="skill-tag">Análisis SIG avanzado</span>
+            <span class="skill-tag">Diseño de instrumentos</span>
+            <span class="skill-tag">Encuestas</span>
+            <span class="skill-tag">Análisis cualitativo</span>
+            <span class="skill-tag">Análisis cuantitativo</span>
+            <span class="skill-tag">Índices de vulnerabilidad</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎤</span>
+            <h3>Comunicación & Divulgación</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Facilitación de talleres</span>
+            <span class="skill-tag">Presentaciones ejecutivas</span>
+            <span class="skill-tag">Infografías</span>
+            <span class="skill-tag">Storytelling visual</span>
+            <span class="skill-tag">Informes técnicos</span>
+            <span class="skill-tag">Español nativo</span>
+            <span class="skill-tag">Inglés intermedio</span>
+            <span class="skill-tag">HTML / CSS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 03. experience</span>
+        <h2 class="section-title">Experiencia <span class="gradient-text">relevante</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" id="exp-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Analista SIG y Modelación Socioterritorial</h3>
+                <p class="timeline-company">PNUD México</p>
+              </div>
+              <span class="timeline-date">Oct 2025 — Abr 2026</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Análisis socioterritorial en zonas de alta vulnerabilidad en Tabasco: integración de variables socioeconómicas y de infraestructura.</li>
+              <li>Cartografía de vulnerabilidad social ante fenómenos de riesgo; identificación de poblaciones en situación prioritaria.</li>
+              <li>Elaboración de reportes técnicos e infografías para tomadores de decisión y trabajo con equipos multidisciplinarios.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>QGIS</span><span>R</span><span>Cartografía temática</span><span>Análisis socioeconómico</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Analista SIG – Calidad del Aire y Territorio</h3>
+                <p class="timeline-company">ICAYC, UNAM</p>
+              </div>
+              <span class="timeline-date">Dic 2025 — Abr 2026</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Análisis de estructura urbana y condiciones socioeconómicas en zonas metropolitanas vulnerables.</li>
+              <li>Producción de informes de investigación con datos territoriales y demográficos.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>ArcGIS</span><span>Python</span><span>Análisis urbano</span><span>Datos demográficos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Analista en Estudios Socio-Urbanos</h3>
+                <p class="timeline-company">Fundación Placemaking México</p>
+              </div>
+              <span class="timeline-date">Mar — Ago 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Trabajo de campo en comunidades urbanas: observación directa, entrevistas y levantamiento de información socioeconómica.</li>
+              <li>Diseño y aplicación de instrumentos de investigación social (encuestas, guías de entrevista, fichas de observación).</li>
+              <li>Facilitación de capacitaciones y talleres participativos con enfoque inclusivo y comunitario.</li>
+              <li>Recopilación y comunicación de indicadores sociales; reportes con recomendaciones basadas en datos.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Investigación social</span><span>Trabajo de campo</span><span>Talleres participativos</span><span>Infografías</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-4">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Internship — Movilidad y Equidad Territorial</h3>
+                <p class="timeline-company">SEMOVI, Ciudad de México</p>
+              </div>
+              <span class="timeline-date">May — Nov 2024</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Levantamiento y seguimiento de bases de datos socioeconómicas y demográficas en campo y gabinete.</li>
+              <li>Análisis de indicadores de bienestar y acceso a servicios en zonas metropolitanas.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Power BI</span><span>Bases de datos</span><span>Indicadores de bienestar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-5">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Internship — Impacto Social del Transporte Público</h3>
+                <p class="timeline-company">WRI México</p>
+              </div>
+              <span class="timeline-date">Jul — Oct 2024</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Evaluación del impacto socioeconómico del gasto en transporte en poblaciones vulnerables.</li>
+              <li>Elaboración de reportes con indicadores económicos y demográficos.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>R</span><span>Análisis socioeconómico</span><span>Reportes técnicos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-6">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Practicante — Gestión de Riesgos y Vulnerabilidad Social</h3>
+                <p class="timeline-company">PNUD México</p>
+              </div>
+              <span class="timeline-date">Feb — May 2023</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Diseño del <strong>Índice de Vulnerabilidad Social 2023</strong> para el estado de Tabasco.</li>
+              <li>Levantamiento y análisis de datos socioeconómicos en comunidades de alto riesgo.</li>
+              <li>Elaboración de planes de gestión integral de riesgos; presentación a funcionarios públicos.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>QGIS</span><span>R</span><span>Índices de vulnerabilidad</span><span>Gestión de riesgos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-7">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Apoyo en Investigación Geográfica y Social</h3>
+                <p class="timeline-company">Instituto de Geografía, UNAM</p>
+              </div>
+              <span class="timeline-date">2021 — 2024</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Participación en proyectos de ordenamiento territorial con análisis socioeconómico y demográfico.</li>
+              <li>Elaboración de atlas temáticos y seguimiento de indicadores sociodemográficos nacionales.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>QGIS</span><span>Ordenamiento territorial</span><span>Atlas temáticos</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EDUCATION ═══════════════ -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 04. education</span>
+        <h2 class="section-title">Formación <span class="gradient-text">académica</span></h2>
+      </div>
+      <div class="edu-grid">
+
+        <div class="edu-card" id="edu-1">
+          <div class="edu-card-top">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-dates">2019 — 2024</div>
+          </div>
+          <h3 class="edu-degree">Licenciatura en Geografía Aplicada</h3>
+          <p class="edu-school">ENCiT – Escuela Nacional de Ciencias de la Tierra, UNAM</p>
+          <p class="edu-description">Titulado en 2024. Especialidad en análisis socioterritorial, SIG, cartografía temática y ordenamiento territorial.</p>
+          <div class="edu-badge">✅ TITULADO</div>
+        </div>
+
+        <div class="edu-card" id="edu-2">
+          <div class="edu-card-top">
+            <div class="edu-icon">🌎</div>
+            <div class="edu-dates">2023</div>
+          </div>
+          <h3 class="edu-degree">Métodos para el Análisis Regional y Ordenamiento Territorial con SIG</h3>
+          <p class="edu-school">Instituto de Geografía, UNAM</p>
+          <p class="edu-description">Curso especializado en herramientas SIG aplicadas al análisis regional y planificación territorial.</p>
+        </div>
+
+        <div class="edu-card" id="edu-3">
+          <div class="edu-card-top">
+            <div class="edu-icon">🏅</div>
+            <div class="edu-dates">2023</div>
+          </div>
+          <h3 class="edu-degree">Ponente: "Toma de Decisiones Basadas en Datos"</h3>
+          <p class="edu-school">PNUD México · Villahermosa, Tabasco</p>
+          <p class="edu-description">Presentación de metodología y resultados del Índice de Vulnerabilidad Social 2023 ante funcionarios públicos y equipos técnicos.</p>
+        </div>
+
+        <div class="edu-card" id="edu-4">
+          <div class="edu-card-top">
+            <div class="edu-icon">🌊</div>
+            <div class="edu-dates">2021</div>
+          </div>
+          <h3 class="edu-degree">Ocean Hackathon México</h3>
+          <p class="edu-school">Proyecto interdisciplinario</p>
+          <p class="edu-description">Proyecto colaborativo sobre conservación marina con enfoque interdisciplinario. Participación destacada.</p>
+        </div>
+
+        <div class="edu-card" id="edu-5">
+          <div class="edu-card-top">
+            <div class="edu-icon">🧬</div>
+            <div class="edu-dates">2024</div>
+          </div>
+          <h3 class="edu-degree">Sistemas Socio-Ecológicos</h3>
+          <p class="edu-school">CentroGEO Aprende</p>
+          <p class="edu-description">Curso sobre el análisis y modelación de sistemas socio-ecológicos complejos y su aplicación en gestión territorial.</p>
+        </div>
+
+        <div class="edu-card" id="edu-6">
+          <div class="edu-card-top">
+            <div class="edu-icon">🦠</div>
+            <div class="edu-dates">2025</div>
+          </div>
+          <h3 class="edu-degree">Hackatón COVID-19 (5 años OMS)</h3>
+          <p class="edu-school">Ciudad Universitaria, UNAM</p>
+          <p class="edu-description">Participación destacada en hackathon sobre análisis territorial y de salud pública en el contexto post-pandemia.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 05. projects</span>
+        <h2 class="section-title">Proyectos <span class="gradient-text">destacados</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured" id="proj-1">
+          <div class="project-image" style="background: linear-gradient(135deg, #0a1a2e 0%, #0f3460 50%, #1a0a3a 100%);">
+            <div class="project-img-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="rgba(0,212,255,0.45)" stroke-width="0.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/><path d="M2 10h20M12 2v20" opacity="0.3"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-badge">⭐ Destacado · PNUD México</div>
+            <h3 class="project-title">Índice de Vulnerabilidad Social — Tabasco 2023</h3>
+            <p class="project-desc">Diseño y construcción del Índice de Vulnerabilidad Social para el estado de Tabasco. Integración de variables socioeconómicas, de infraestructura y de riesgo. Los resultados se presentaron a funcionarios públicos para orientar la toma de decisiones en gestión de riesgos.</p>
+            <div class="project-tech">
+              <span>QGIS</span><span>R</span><span>Análisis socioeconómico</span><span>Cartografía</span><span>Índices compuestos</span>
+            </div>
+            <button
+              type="button"
+              class="btn-pdf-open"
+              onclick="openPdfModal('https://docs.google.com/viewer?url=https://raw.githubusercontent.com/studyx1/LPSF_P/main/1.1%2520Compendio%2520Cartogr%25C3%25A1fico_IVS_Localidad_Estatal.pdf&embedded=true')"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Ver Compendio Cartográfico
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-2">
+          <div class="project-image" style="background: linear-gradient(135deg, #2e0a0a 0%, #1a0505 100%);">
+            <div class="project-img-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="rgba(255,100,100,0.45)" stroke-width="0.8"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Incidencia de Incendios en Municipios</h3>
+            <p class="project-desc">Regionalización y clasificación por cuartiles de la incidencia de incendios forestales a nivel municipal. Análisis espacial enfocado en la identificación de zonas críticas de riesgo.</p>
+            <div class="project-tech">
+              <span>QGIS</span><span>Análisis espacial</span><span>Estadística</span><span>Clasificación</span>
+            </div>
+            <button
+              type="button"
+              class="btn-pdf-open"
+              onclick="openPdfModal('https://docs.google.com/viewer?url=https://raw.githubusercontent.com/studyx1/LPSF_P/main/Regionalizaci%25C3%25B3n%2520de%2520Incidencia%2520de%2520Incendios.pdf&embedded=true')"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Ver Análisis de Incendios
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-3">
+          <div class="project-image proj-image-real" style="background: #0a1a0a;">
+            <img
+              src="https://raw.githubusercontent.com/studyx1/LPSF_P/main/01.%20Plantilla%201_10%20millones.jpg"
+              alt="Tasa de Motorización — Atlas Nacional de México 2025"
+              class="proj-real-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="project-img-placeholder" style="display:none;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="rgba(0,255,150,0.45)" stroke-width="0.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <button type="button" class="proj-link" onclick="openImgModal('https://raw.githubusercontent.com/studyx1/LPSF_P/main/01.%20Plantilla%201_10%20millones.jpg', 'Tasa de Motorización — Atlas Nacional de México 2025')" aria-label="Ver imagen completa">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Tasa de Motorización — Atlas Nacional de México 2025</h3>
+            <p class="project-desc">Cartografía temática a escala 1:10,000,000 sobre la tasa de motorización en México. Elaborada para el Atlas Nacional de México 2025, con análisis territorial de la distribución de vehículos por habitante a nivel estatal.</p>
+            <div class="project-tech">
+              <span>QGIS</span><span>ArcGIS</span><span>Cartografía temática</span><span>Atlas Nacional</span>
+            </div>
+          </div>
+        </div>
+        <!-- GeoVis Shiny App -->
+        <div class="project-card" id="proj-4">
+          <div class="project-image" style="background: linear-gradient(135deg, #0a1a2e 0%, #0d2440 50%, #0a1020 100%);">
+            <div class="project-overlay">
+              <div class="project-links">
+                <button type="button" class="proj-link" onclick="openAppModal('https://luispa2025.shinyapps.io/GEOVIS1/')" aria-label="Abrir app">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-img-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(0,212,255,0.4)" stroke-width="0.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10" r="3" opacity="0.5"/><path d="M7 10h2M15 10h2" opacity="0.4"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-badge">🎓 Tesis de Licenciatura</div>
+            <h3 class="project-title">GeoVis — Análisis de Accesibilidad Urbana</h3>
+            <p class="project-desc">Aplicación web interactiva desarrollada en R Shiny como parte de la tesis de licenciatura. Visualiza y analiza indicadores de accesibilidad territorial, movilidad y equidad espacial en zonas urbanas de México.</p>
+            <div class="project-tech">
+              <span>R Shiny</span><span>Leaflet</span><span>QGIS</span><span>Análisis espacial</span><span>Tesis UNAM</span>
+            </div>
+            <button
+              type="button"
+              class="btn-pdf-open"
+              onclick="openAppModal('https://luispa2025.shinyapps.io/GEOVIS1/')"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              Abrir App Interactiva
+            </button>
+          </div>
+        </div>
+
+        <!-- SEMOVI Mobility Project -->
+        <div class="project-card" id="proj-5">
+          <div class="project-image" style="background: linear-gradient(135deg, #0b221e 0%, #051412 100%);">
+            <div class="project-img-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="rgba(0,255,150,0.45)" stroke-width="0.8"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-badge">🚲 Servicio Social / SEMOVI</div>
+            <h3 class="project-title">Infraestructura Ciclista y Modernización de Autobuses</h3>
+            <p class="project-desc">Reporte técnico y de seguimiento sobre la infraestructura de movilidad ciclista y los avances en la modernización de los sistemas de transporte concesionado (autobuses) en la Ciudad de México.</p>
+            <div class="project-tech">
+              <span>Movilidad urbana</span><span>SEMOVI</span><span>Transporte Público</span><span>Planificación Territorial</span>
+            </div>
+            <button
+              type="button"
+              class="btn-pdf-open"
+              onclick="openPdfModal('https://docs.google.com/viewer?url=https%3A%2F%2Fraw.githubusercontent.com%2Fstudyx1%2FLPSF_P%2Fmain%2Fnfraestructura%2520ciclista%2520Y%2520%2520AVANCES%2520EN%2520MODERNIZACI%25C3%2593N%2520DE%2520AUTOBUSES.pdf&embedded=true')"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Ver Reporte de Movilidad
+            </button>
+          </div>
+        </div>
+
+        <!-- WRI Mexico Transport Project -->
+        <div class="project-card" id="proj-6">
+          <div class="project-image" style="background: linear-gradient(135deg, #0a1f2e 0%, #050f17 100%);">
+            <div class="project-img-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,255,0.45)" stroke-width="0.8"><path d="M17 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/><path d="M19 18h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 11.6 16 11 16 11s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 13v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="18" r="2"/><path d="M9 18h2"/><circle cx="15" cy="18" r="2"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-badge">🚇 Internship / WRI México</div>
+            <h3 class="project-title">Panorama del Gasto en Hogares en Transporte Público</h3>
+            <p class="project-desc">Evaluación y análisis espacial del impacto socioeconómico del gasto en transporte público en poblaciones vulnerables dentro de zonas metropolitanas de México.</p>
+            <div class="project-tech">
+              <span>WRI México</span><span>Transporte Público</span><span>Análisis socioeconómico</span><span>Indicadores demográficos</span>
+            </div>
+            <button
+              type="button"
+              class="btn-pdf-open"
+              onclick="openPdfModal('https://docs.google.com/viewer?url=https%3A%2F%2Fraw.githubusercontent.com%2Fstudyx1%2FLPSF_P%2Fmain%2FANEXO_ZM_merged.pdf&embedded=true')"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Ver Anexo ZM PDF
+            </button>
+          </div>
+        </div>
+
+              <!-- ICAYC Pending Project -->
+        <div class="project-card" id="proj-7">
+          <div class="project-image" style="background: linear-gradient(135deg, #0a1a2e 0%, #0f3460 50%, #1a0a3a 100%);">
+            <div class="project-img-placeholder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="rgba(0,212,255,0.45)" stroke-width="0.8">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6"  y1="20" x2="6"  y2="14"/>
+                <line x1="2"  y1="20" x2="22" y2="20"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-badge">🌡️ ICAyCC – En espera de publicación</div>
+            <h3 class="project-title">Análisis de Variables Sociodemográficas</h3>
+            <p class="project-desc">Compendio cartográfico elaborado con datos sociodemográficos y de vulnerabilidad a nivel nacional, en colaboración con el Instituto de Ciencias de la Atmósfera y Cambio Climático (ICAyCC) de la UNAM.</p>
+            <div class="project-tech">
+              <span>QGIS</span><span>R</span><span>SIG</span><span>ICAyCC · UNAM</span>
+            </div>
+            <button type="button" class="btn-pdf-open" onclick="openPdfModal('https://docs.google.com/viewer?url=https%3A%2F%2Fraw.githubusercontent.com%2Fstudyx1%2FLPSF_P%2Fmain%2FCOMPENDIO%20CARTOGR%25C3%2581FICO%20ELABORADO%20POR%20LUIS%20PABLO.pdf&embedded=true')">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Ver Compendio
+            </button>
+          </div>
+        </div>
+</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 06. contact</span>
+        <h2 class="section-title">¿Hablamos? <span class="gradient-text">Escríbeme</span></h2>
+        <p class="section-subtitle">Estoy disponible para proyectos, colaboraciones institucionales o simplemente para conversar sobre territorio y datos.</p>
+      </div>
+      <div class="contact-cards-centered">
+          <div class="contact-info-item" id="contact-email">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <p class="contact-info-label">Email</p>
+              <a href="mailto:sanslu2019a@gmail.com" class="contact-info-value">sanslu2019a@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item" id="contact-phone">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact-info-label">Teléfono</p>
+              <a href="tel:5616089081" class="contact-info-value">56 1608 9081</a>
+            </div>
+          </div>
+          <div class="contact-info-item" id="contact-location">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact-info-label">Ubicación</p>
+              <span class="contact-info-value">CDMX</span>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="#hero" class="footer-logo">
+        <span class="logo-bracket">&lt;</span>LPSF<span class="logo-bracket">/&gt;</span>
+      </a>
+      <p class="footer-copy">© 2025 Luis Pablo Sánchez Fabián · Geógrafo Aplicado · UNAM</p>
+      <div class="footer-social">
+        <a href="mailto:sanslu2019a@gmail.com" aria-label="Email" class="social-link" id="footer-email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+        <a href="tel:5616089081" aria-label="Teléfono" class="social-link" id="footer-phone">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-overlay" id="imgModal" onclick="if(event.target===this) closeImgModal()">
+    <div class="img-modal-content">
+      <button class="modal-close" onclick="closeImgModal()" aria-label="Cerrar">&times;</button>
+      <img id="imgModalSrc" src="" alt="" class="img-modal-img" />
+      <p id="imgModalCaption" class="img-modal-caption"></p>
+    </div>
+  </div>
+
+  <!-- PDF Modal -->
+  <div class="modal-overlay" id="pdfModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closePdfModal" onclick="closePdf()" aria-label="Cerrar">&times;</button>
+      <iframe class="pdf-iframe" src="" frameborder="0" id="pdfIframe"></iframe>
+    </div>
+  </div>
+
+  <!-- App Modal -->
+  <div class="modal-overlay" id="appModal" onclick="if(event.target===this) closeAppModal()">
+    <div class="modal-content app-modal-content">
+      <div class="app-modal-header">
+        <span class="app-modal-title">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          GeoVis — Análisis de Accesibilidad Urbana
+        </span>
+        <button class="modal-close app-modal-close" onclick="closeAppModal()" aria-label="Cerrar">&times;</button>
+      </div>
+      <iframe class="pdf-iframe" src="" frameborder="0" id="appIframe" allow="fullscreen"></iframe>
+    </div>
+  </div>
+
+  <script>
+    function openPdfModal(pdfUrl) {
+      const modal = document.getElementById('pdfModal');
+      const iframe = document.getElementById('pdfIframe');
+      if (modal && iframe) {
+        iframe.src = pdfUrl;
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+    function closePdf() {
+      const modal = document.getElementById('pdfModal');
+      const iframe = document.getElementById('pdfIframe');
+      if (modal && iframe) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+        setTimeout(() => { iframe.src = ''; }, 300);
+      }
+    }
+    function openImgModal(src, caption) {
+      const modal = document.getElementById('imgModal');
+      const img   = document.getElementById('imgModalSrc');
+      const cap   = document.getElementById('imgModalCaption');
+      if (modal && img) {
+        img.src = src;
+        img.alt = caption || '';
+        if (cap) cap.textContent = caption || '';
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+    function closeImgModal() {
+      const modal = document.getElementById('imgModal');
+      const img   = document.getElementById('imgModalSrc');
+      if (modal && img) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+        setTimeout(() => { img.src = ''; }, 300);
+      }
+    }
+    function openAppModal(url) {
+      const modal  = document.getElementById('appModal');
+      const iframe = document.getElementById('appIframe');
+      if (modal && iframe) {
+        iframe.src = url;
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+    function closeAppModal() {
+      const modal  = document.getElementById('appModal');
+      const iframe = document.getElementById('appIframe');
+      if (modal && iframe) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+        setTimeout(() => { iframe.src = ''; }, 400);
+      }
+    }
+    document.addEventListener('DOMContentLoaded', () => {
+      const modal = document.getElementById('pdfModal');
+      modal?.addEventListener('click', (e) => {
+        if (e.target === modal) closePdf();
+      });
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
